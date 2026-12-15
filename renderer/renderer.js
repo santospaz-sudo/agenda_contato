@@ -73,8 +73,6 @@ formulario.addEventListener('submit', async (evento) => {
   formulario.reset();
   focarNome();
 });
-
-// Menu Arquivo > Novo contato (CmdOrCtrl+N)
 window.api.aoNovoContato(() => {
   limparMensagem();
   focarNome();

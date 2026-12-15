@@ -7,13 +7,9 @@ const repositorio = require('./repositorio');
 
 let janela = null;
 
-// ---------- Arquivo JSON em app.getPath('userData') ----------
-
 function caminhoArquivo() {
   return path.join(app.getPath('userData'), 'contatos.json');
 }
-
-// ---------- IPC: ipcMain.handle <-> ipcRenderer.invoke ----------
 
 ipcMain.handle('contatos:listar', () => {
   return { ok: true, contatos: repositorio.listar(caminhoArquivo()) };
@@ -28,8 +24,6 @@ ipcMain.handle('contatos:adicionar', (_evento, dados) => {
   repositorio.salvar(arquivo, resultado.contatos);
   return { ok: true, contatos: resultado.contatos };
 });
-
-// ---------- Janela e menu ----------
 
 function criarJanela() {
   janela = new BrowserWindow({
