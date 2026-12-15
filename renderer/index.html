@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda de Contatos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Agenda de Contatos</h1>
+      <p id="contador" class="contador" aria-live="polite"></p>
+    </header>
+
+    <form id="formulario" novalidate autocomplete="off">
+      <div class="campo">
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Luis Paz">
+      </div>
+      <div class="campo">
+        <label for="telefone">Telefone</label>
+        <input id="telefone" name="telefone" type="tel" placeholder="(99) 98888-7777">
+      </div>
+      <button type="submit">Adicionar</button>
+      <p id="mensagem" class="mensagem" role="alert" hidden></p>
+    </form>
+
+    <section aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">Contatos</h2>
+      <ul id="lista"></ul>
+      <p id="vazio" class="vazio" hidden>Nenhum contato ainda. Preencha o nome e o telefone acima e clique em Adicionar.</p>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

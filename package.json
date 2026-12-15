@@ -1,0 +1,14 @@
+{
+  "name": "agenda-de-contatos",
+  "productName": "Agenda de Contatos",
+  "version": "1.0.0",
+  "description": "Agenda de contatos simples feita com Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
